@@ -1,0 +1,20 @@
+# Godot 4+ specific ignores
+.godot/
+.import/
+.export/
+*.tmp
+*.log
+*.import
+
+# Mono / C# related (si no usas C#, puedes omitir)
+mono_crash.*
+bin/
+obj/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.swp
